@@ -62,7 +62,7 @@ resource "terraform_data" "cluster_destroy" {
   input = {
     host     = aws_instance.workstation.public_ip
     password = var.ssh_password
-  }
+  } 
 
   provisioner "remote-exec" {
     when = destroy
